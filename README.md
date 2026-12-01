@@ -4,9 +4,9 @@
 
 An hourly sepsis risk score for ICU patients, built on 40,336 real ICU stays from two US hospital systems (PhysioNet/CinC Challenge 2019). The model is trained on hospital A and tested on hospital B, which it never saw. It is evaluated the way a bedside alarm would be used: how many septic patients get a warning in time, how early, and how many false alarms the nurses would have to deal with.
 
-![The demo: risk over an ICU stay for an unseen hospital-B patient, alerts, vital signs and the SHAP explanation of one hour](docs/demo.png)
+![Demo: choosing a hospital-B patient who develops sepsis, the risk curve with an alert 12 hours before onset, vital signs, the SHAP explanation updating as the hour changes, a patient without sepsis and no alerts, and the results tables](docs/demo.gif)
 
-*An unseen hospital-B patient: the risk rises over the stay, alerts (▲) fire 11 hours before clinical sepsis onset (black line), and SHAP shows which measurements drove the risk at the selected hour.*
+*Two patients from hospital B, which the model never saw. The first develops sepsis: the first alert (▲) fires 12 hours before clinical onset (black line), and SHAP shows which measurements drove the risk at each hour. The second never develops sepsis and gets no alerts. These two were picked as clear examples; the tables below give the rates over all patients.*
 
 > Research project on public data. Not a medical device and not for clinical use.
 
