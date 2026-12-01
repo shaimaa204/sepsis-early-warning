@@ -1,0 +1,384 @@
+{
+ "data": {
+  "hours": 1552210,
+  "patients": 40336,
+  "by_hospital": {
+   "A": {
+    "patients": 20336,
+    "septic": 1790,
+    "septic_on_arrival": 203
+   },
+   "B": {
+    "patients": 20000,
+    "septic": 1142,
+    "septic_on_arrival": 223
+   }
+  },
+  "features": 153
+ },
+ "split_patients": {
+  "train": 14235,
+  "val": 3050,
+  "test": 3051,
+  "B": 20000
+ },
+ "lgb_rounds": 71,
+ "thresholds": {
+  "lgb": 0.0225,
+  "logreg": 0.025,
+  "sirs": 0.5,
+  "qsofa": 0.5
+ },
+ "test_A": {
+  "lgb": {
+   "auroc": 0.8288,
+   "auprc": 0.1114,
+   "brier": 0.0204,
+   "prevalence": 0.0216,
+   "utility": 0.4342,
+   "threshold": 0.0225,
+   "septic_patients": 240,
+   "sensitivity": 0.85,
+   "median_lead_h": 8.0,
+   "false_alerts_per_100_patient_days": 90.0821,
+   "alert_ppv": 0.076
+  },
+  "logreg": {
+   "auroc": 0.8022,
+   "auprc": 0.0954,
+   "brier": 0.0207,
+   "prevalence": 0.0216,
+   "utility": 0.3991,
+   "threshold": 0.025,
+   "septic_patients": 240,
+   "sensitivity": 0.8458,
+   "median_lead_h": 8.0,
+   "false_alerts_per_100_patient_days": 97.013,
+   "alert_ppv": 0.0667
+  },
+  "sirs": {
+   "auroc": 0.6113,
+   "auprc": 0.0314,
+   "brier": 0.1529,
+   "prevalence": 0.0216,
+   "utility": 0.0743,
+   "threshold": 0.5,
+   "septic_patients": 240,
+   "sensitivity": 0.8125,
+   "median_lead_h": 8.0,
+   "false_alerts_per_100_patient_days": 177.7061,
+   "alert_ppv": 0.0342
+  },
+  "qsofa": {
+   "auroc": 0.5794,
+   "auprc": 0.0267,
+   "brier": 0.1352,
+   "prevalence": 0.0216,
+   "utility": 0.0384,
+   "threshold": 0.5,
+   "septic_patients": 240,
+   "sensitivity": 0.8583,
+   "median_lead_h": 8.0,
+   "false_alerts_per_100_patient_days": 219.2112,
+   "alert_ppv": 0.0307
+  }
+ },
+ "external_B": {
+  "lgb": {
+   "auroc": 0.7916,
+   "auprc": 0.064,
+   "brier": 0.0146,
+   "prevalence": 0.0141,
+   "utility": 0.2997,
+   "threshold": 0.0225,
+   "septic_patients": 919,
+   "sensitivity": 0.7127,
+   "median_lead_h": 8.0,
+   "false_alerts_per_100_patient_days": 52.4478,
+   "alert_ppv": 0.0644
+  },
+  "logreg": {
+   "auroc": 0.74,
+   "auprc": 0.0579,
+   "brier": 0.0179,
+   "prevalence": 0.0141,
+   "utility": 0.2051,
+   "threshold": 0.025,
+   "septic_patients": 919,
+   "sensitivity": 0.6649,
+   "median_lead_h": 8.0,
+   "false_alerts_per_100_patient_days": 68.8271,
+   "alert_ppv": 0.0468
+  },
+  "sirs": {
+   "auroc": 0.6651,
+   "auprc": 0.0276,
+   "brier": 0.1139,
+   "prevalence": 0.0141,
+   "utility": -0.0136,
+   "threshold": 0.5,
+   "septic_patients": 919,
+   "sensitivity": 0.7758,
+   "median_lead_h": 8.0,
+   "false_alerts_per_100_patient_days": 138.9566,
+   "alert_ppv": 0.0275
+  },
+  "qsofa": {
+   "auroc": 0.5785,
+   "auprc": 0.0182,
+   "brier": 0.1073,
+   "prevalence": 0.0141,
+   "utility": -0.1802,
+   "threshold": 0.5,
+   "septic_patients": 919,
+   "sensitivity": 0.7791,
+   "median_lead_h": 8.0,
+   "false_alerts_per_100_patient_days": 191.7237,
+   "alert_ppv": 0.0204
+  }
+ },
+ "operating_points_test_A": [
+  {
+   "auroc": 0.8288,
+   "auprc": 0.1114,
+   "brier": 0.0204,
+   "prevalence": 0.0216,
+   "utility": 0.3053,
+   "threshold": 0.01,
+   "septic_patients": 240,
+   "sensitivity": 0.9583,
+   "median_lead_h": 9.0,
+   "false_alerts_per_100_patient_days": 192.3337,
+   "alert_ppv": 0.0434
+  },
+  {
+   "auroc": 0.8288,
+   "auprc": 0.1114,
+   "brier": 0.0204,
+   "prevalence": 0.0216,
+   "utility": 0.4269,
+   "threshold": 0.02,
+   "septic_patients": 240,
+   "sensitivity": 0.8667,
+   "median_lead_h": 9.0,
+   "false_alerts_per_100_patient_days": 101.1837,
+   "alert_ppv": 0.0702
+  },
+  {
+   "auroc": 0.8288,
+   "auprc": 0.1114,
+   "brier": 0.0204,
+   "prevalence": 0.0216,
+   "utility": 0.418,
+   "threshold": 0.03,
+   "septic_patients": 240,
+   "sensitivity": 0.7708,
+   "median_lead_h": 8.0,
+   "false_alerts_per_100_patient_days": 65.6223,
+   "alert_ppv": 0.0895
+  },
+  {
+   "auroc": 0.8288,
+   "auprc": 0.1114,
+   "brier": 0.0204,
+   "prevalence": 0.0216,
+   "utility": 0.3536,
+   "threshold": 0.05,
+   "septic_patients": 240,
+   "sensitivity": 0.575,
+   "median_lead_h": 8.0,
+   "false_alerts_per_100_patient_days": 36.6494,
+   "alert_ppv": 0.1131
+  },
+  {
+   "auroc": 0.8288,
+   "auprc": 0.1114,
+   "brier": 0.0204,
+   "prevalence": 0.0216,
+   "utility": 0.2954,
+   "threshold": 0.08,
+   "septic_patients": 240,
+   "sensitivity": 0.475,
+   "median_lead_h": 8.5,
+   "false_alerts_per_100_patient_days": 21.7398,
+   "alert_ppv": 0.1491
+  },
+  {
+   "auroc": 0.8288,
+   "auprc": 0.1114,
+   "brier": 0.0204,
+   "prevalence": 0.0216,
+   "utility": 0.2484,
+   "threshold": 0.1,
+   "septic_patients": 240,
+   "sensitivity": 0.4125,
+   "median_lead_h": 9.0,
+   "false_alerts_per_100_patient_days": 17.1259,
+   "alert_ppv": 0.1601
+  },
+  {
+   "auroc": 0.8288,
+   "auprc": 0.1114,
+   "brier": 0.0204,
+   "prevalence": 0.0216,
+   "utility": 0.18,
+   "threshold": 0.15,
+   "septic_patients": 240,
+   "sensitivity": 0.3125,
+   "median_lead_h": 8.0,
+   "false_alerts_per_100_patient_days": 10.0136,
+   "alert_ppv": 0.1945
+  },
+  {
+   "auroc": 0.8288,
+   "auprc": 0.1114,
+   "brier": 0.0204,
+   "prevalence": 0.0216,
+   "utility": 0.1246,
+   "threshold": 0.2,
+   "septic_patients": 240,
+   "sensitivity": 0.2542,
+   "median_lead_h": 7.0,
+   "false_alerts_per_100_patient_days": 6.4272,
+   "alert_ppv": 0.2104
+  },
+  {
+   "auroc": 0.8288,
+   "auprc": 0.1114,
+   "brier": 0.0204,
+   "prevalence": 0.0216,
+   "utility": 0.0481,
+   "threshold": 0.3,
+   "septic_patients": 240,
+   "sensitivity": 0.1083,
+   "median_lead_h": 6.0,
+   "false_alerts_per_100_patient_days": 2.6193,
+   "alert_ppv": 0.2073
+  }
+ ],
+ "leakage": {
+  "row_split_auroc_on_held_out_rows": 0.9948,
+  "patient_split_auroc_on_test_A": 0.8288,
+  "row_split_model_auroc_on_B": 0.7165,
+  "patient_split_model_auroc_on_B": 0.7916
+ },
+ "calibration": {
+  "test": [
+   {
+    "predicted": 0.0035,
+    "observed": 0.0003
+   },
+   {
+    "predicted": 0.0044,
+    "observed": 0.0012
+   },
+   {
+    "predicted": 0.0054,
+    "observed": 0.0025
+   },
+   {
+    "predicted": 0.0067,
+    "observed": 0.006
+   },
+   {
+    "predicted": 0.0083,
+    "observed": 0.0077
+   },
+   {
+    "predicted": 0.0106,
+    "observed": 0.0114
+   },
+   {
+    "predicted": 0.014,
+    "observed": 0.0175
+   },
+   {
+    "predicted": 0.0195,
+    "observed": 0.025
+   },
+   {
+    "predicted": 0.0318,
+    "observed": 0.042
+   },
+   {
+    "predicted": 0.1247,
+    "observed": 0.1025
+   }
+  ],
+  "B": [
+   {
+    "predicted": 0.0032,
+    "observed": 0.0021
+   },
+   {
+    "predicted": 0.0041,
+    "observed": 0.0031
+   },
+   {
+    "predicted": 0.0048,
+    "observed": 0.0035
+   },
+   {
+    "predicted": 0.0057,
+    "observed": 0.0051
+   },
+   {
+    "predicted": 0.0068,
+    "observed": 0.0059
+   },
+   {
+    "predicted": 0.0081,
+    "observed": 0.0075
+   },
+   {
+    "predicted": 0.0098,
+    "observed": 0.0102
+   },
+   {
+    "predicted": 0.0125,
+    "observed": 0.0135
+   },
+   {
+    "predicted": 0.0187,
+    "observed": 0.0226
+   },
+   {
+    "predicted": 0.1237,
+    "observed": 0.068
+   }
+  ]
+ },
+ "top_features": {
+  "FiO2_hrs_since": 0.2665,
+  "ICULOS": 0.2587,
+  "Unit1": 0.1298,
+  "Creatinine_last": 0.1101,
+  "Temp_max6h": 0.0697,
+  "Resp_mean6h": 0.0624,
+  "shock_index": 0.0607,
+  "WBC_last": 0.0568,
+  "HospAdmTime": 0.0568,
+  "Lactate_hrs_since": 0.0504,
+  "sirs": 0.049,
+  "BUN_last": 0.0378,
+  "Temp_last": 0.0365,
+  "Glucose_last": 0.0347,
+  "FiO2_last": 0.0346,
+  "Platelets_last": 0.0324,
+  "Lactate_last": 0.0292,
+  "PTT_last": 0.0286,
+  "Calcium_last": 0.0286,
+  "Resp_min6h": 0.0279
+ },
+ "ablation_process_features": {
+  "n_process_features_removed": 62,
+  "test_A": {
+   "all_features_auroc": 0.8288,
+   "physiology_only_auroc": 0.7856
+  },
+  "external_B": {
+   "all_features_auroc": 0.7916,
+   "physiology_only_auroc": 0.7402
+  }
+ }
+}

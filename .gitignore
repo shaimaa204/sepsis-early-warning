@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+data/raw
+data/raw/
+data/cache/
+.pytest_cache/
+.ruff_cache/
