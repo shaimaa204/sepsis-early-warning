@@ -1,5 +1,7 @@
 # 🩺 Sepsis Early Warning — ICU risk model tested on an unseen hospital
 
+**Shaimaa AlQahwaji** · AI Engineer · [GitHub](https://github.com/shaimaa204) · [LinkedIn](https://www.linkedin.com/in/shaimaa-alqahwaji-6bb501252)
+
 An hourly sepsis risk score for ICU patients, built on 40,336 real ICU stays from two US hospital systems (PhysioNet/CinC Challenge 2019). The model is trained on hospital A and tested on hospital B, which it never saw. It is evaluated the way a bedside alarm would be used: how many septic patients get a warning in time, how early, and how many false alarms the nurses would have to deal with.
 
 ![The demo: risk over an ICU stay for an unseen hospital-B patient, alerts, vital signs and the SHAP explanation of one hour](docs/demo.png)
@@ -163,6 +165,10 @@ tests/                  pytest, no data needed
 - The sepsis label follows Sepsis-3 as derived by the challenge organisers from records, not a clinician's diagnosis.
 - No mental-status data (GCS), so qSOFA uses 2 of its 3 items, which handicaps that baseline.
 - Hour-level retrospective evaluation; a real alarm would need a prospective silent trial.
+
+## Author
+
+Shaimaa AlQahwaji: design, data pipeline, modelling, evaluation and demo. Code released under the MIT License.
 
 ## Data and credit
 
